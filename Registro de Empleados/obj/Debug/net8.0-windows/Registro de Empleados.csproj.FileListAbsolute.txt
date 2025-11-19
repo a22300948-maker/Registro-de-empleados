@@ -1,0 +1,19 @@
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\Registro de Empleados_MarkupCompile.cache
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\Registro de Empleados.g.resources
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\Registro de Empleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\Registro de Empleados.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\Registro de Empleados.AssemblyInfo.cs
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\Registro de Empleados.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\bin\Debug\net8.0-windows\Registro de Empleados.exe
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\bin\Debug\net8.0-windows\Registro de Empleados.deps.json
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\bin\Debug\net8.0-windows\Registro de Empleados.runtimeconfig.json
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\bin\Debug\net8.0-windows\Registro de Empleados.dll
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\bin\Debug\net8.0-windows\Registro de Empleados.pdb
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\Registro de Empleados.dll
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\refint\Registro de Empleados.dll
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\Registro de Empleados.pdb
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\Registro de Empleados.genruntimeconfig.cache
+C:\Users\PC\source\repos\Registro de Empleados\Registro de Empleados\obj\Debug\net8.0-windows\ref\Registro de Empleados.dll

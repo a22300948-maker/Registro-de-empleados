@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\Registro de Empleados\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14BA2AB2-F41A-4E24-870A-122D2E21278F}|Registro de Empleados\\Registro de Empleados.csproj|c:\\users\\pc\\source\\repos\\registro de empleados\\registro de empleados\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14BA2AB2-F41A-4E24-870A-122D2E21278F}|Registro de Empleados\\Registro de Empleados.csproj|solutionrelative:registro de empleados\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14BA2AB2-F41A-4E24-870A-122D2E21278F}|Registro de Empleados\\Registro de Empleados.csproj|c:\\users\\pc\\source\\repos\\registro de empleados\\registro de empleados\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{14BA2AB2-F41A-4E24-870A-122D2E21278F}|Registro de Empleados\\Registro de Empleados.csproj|solutionrelative:registro de empleados\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Registro de Empleados\\Registro de Empleados\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Registro de Empleados\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Registro de Empleados\\Registro de Empleados\\MainWindow.xaml",
+              "RelativeToolTip": "Registro de Empleados\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T17:04:50.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\Registro de Empleados\\Registro de Empleados\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Registro de Empleados\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\Registro de Empleados\\Registro de Empleados\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Registro de Empleados\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T17:04:48.478Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
